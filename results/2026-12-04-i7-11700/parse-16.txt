@@ -1,0 +1,16 @@
+# oxabl, 16 threads (a quiet run)
+== oxabl 34f56853, 16 threads
+Found 10386 ABL files
+oxabl run 1: wall 2.13 s, peak RSS 216620 KB
+Found 10386 ABL files
+oxabl run 2: wall 2.11 s, peak RSS 221848 KB
+Found 10386 ABL files
+oxabl run 3: wall 2.14 s, peak RSS 208760 KB
+
+# Proparse (Riverside 3.11.1), 16 threads
+== Proparse (Riverside), 16 threads
+files=10386 setup_ms=765.4 jvm_start_to_main_ms=26
+{"pass":1,"ms":126855.9,"files":10386,"failures":0,"syntax_errors":0,"mode":"parse","threads":16}
+{"pass":2,"ms":100407.3,"files":10386,"failures":0,"syntax_errors":0,"mode":"parse","threads":16}
+{"pass":3,"ms":98921.7,"files":10386,"failures":0,"syntax_errors":0,"mode":"parse","threads":16}
+riverside: wall 327.50 s, peak RSS 8535924 KB

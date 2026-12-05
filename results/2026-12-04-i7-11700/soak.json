@@ -1,0 +1,57 @@
+{
+ "summary": {
+  "stopped_early": false,
+  "seed": 1,
+  "edits": 5000,
+  "seconds": 63.6,
+  "docs": 6,
+  "notifications": 763,
+  "server_requests": 87,
+  "format_ms_p50_p95_max": [
+   0.4,
+   0.6,
+   2.6
+  ],
+  "lens_ms_p50_p95_max": [
+   0.3,
+   0.5,
+   2.7
+  ],
+  "unanswered": {
+   "format": 0,
+   "lens": 0
+  },
+  "lsp": {
+   "rss_kb_start_peak_end": [
+    24968,
+    26520,
+    26520
+   ],
+   "rss_kb_per_1000_edits_whole": 157.1,
+   "rss_kb_per_1000_edits_second_half": 509.9,
+   "threads_max": 8,
+   "fds_max": 7,
+   "cpu_seconds_total": 0.8,
+   "last_seen_at_edit": 5000,
+   "idle_cpu_percent": 0.0,
+   "idle_rss_kb": 26520
+  },
+  "daemon": {
+   "rss_kb_start_peak_end": [
+    21496,
+    24808,
+    24808
+   ],
+   "rss_kb_per_1000_edits_whole": 321.6,
+   "rss_kb_per_1000_edits_second_half": 627.9,
+   "threads_max": 9,
+   "fds_max": 11,
+   "cpu_seconds_total": 0.8,
+   "last_seen_at_edit": 5000,
+   "idle_cpu_percent": 0.0,
+   "idle_rss_kb": 24808
+  },
+  "lsp_alive_at_end": true,
+  "daemon_alive_at_end": true
+ }
+}

@@ -1,0 +1,116 @@
+diff --git i/crates/oxabl_bench/src/generate.rs w/crates/oxabl_bench/src/generate.rs
+index 4c3e0205..16ed47a1 100644
+--- i/crates/oxabl_bench/src/generate.rs
++++ w/crates/oxabl_bench/src/generate.rs
+@@ -1315,6 +1315,10 @@ pub fn generate(knobs: &Knobs) -> Workspace {
+     }
+ 
+     // Classes: runs of classes in a package inherit from the one before.
++    // `inherited` is the number of `Step<m>` methods that the ancestors of the
++    // next class define; a class that defines one of them again must say
++    // OVERRIDE, or the AVM rejects it (13000).
++    let mut inherited = 0;
+     for (n, name) in classes.iter().enumerate() {
+         let per = knobs.classes_per_package.max(1);
+         let base = n % per == 0 || n % 4 == 0;
+@@ -1325,7 +1329,9 @@ pub fn generate(knobs: &Knobs) -> Workspace {
+             writeln!(out, "&SCOPED-DEFINE cv{n} {n}").unwrap();
+         }
+         write!(out, "CLASS {name}").unwrap();
+-        if !base {
++        if base {
++            inherited = 0;
++        } else {
+             write!(out, " INHERITS {}", classes[n - 1]).unwrap();
+         }
+         out.push_str(":\n");
+@@ -1362,9 +1368,10 @@ pub fn generate(knobs: &Knobs) -> Workspace {
+         let mut m = 0;
+         while written < lines {
+             let start = out.len();
++            let over = if m < inherited { "OVERRIDE " } else { "" };
+             writeln!(
+                 out,
+-                "    METHOD PUBLIC CHARACTER Step{m}(INPUT pi-value AS INTEGER):"
++                "    METHOD PUBLIC {over}CHARACTER Step{m}(INPUT pi-value AS INTEGER):"
+             )
+             .unwrap();
+             Writer::variables(&mut out, "m", "        ");
+@@ -1383,6 +1390,7 @@ pub fn generate(knobs: &Knobs) -> Workspace {
+             written += out[start..].bytes().filter(|&b| b == b'\n').count();
+             m += 1;
+         }
++        inherited = inherited.max(m);
+         out.push_str("END CLASS.\n");
+         let path = format!("src/{}.cls", name.replace('.', "/"));
+         add(&mut files, path, out, Vec::new(), true);
+diff --git i/crates/oxabl_bench/tests/generate.rs w/crates/oxabl_bench/tests/generate.rs
+index 25ce068e..6e10fcd0 100644
+--- i/crates/oxabl_bench/tests/generate.rs
++++ w/crates/oxabl_bench/tests/generate.rs
+@@ -185,7 +185,7 @@ fn fingerprint(knobs: &Knobs) -> u64 {
+ fn the_ci_workspace_does_not_change() {
+     assert_eq!(
+         fingerprint(&Preset::Ci.knobs()),
+-        4_926_732_877_128_225_756,
++        5_377_428_083_852_799_078,
+         "the ci workspace changed"
+     );
+ }
+@@ -259,6 +259,56 @@ fn the_erp_preset_has_the_shape_of_a_large_real_workspace() {
+     assert!(new > 0.15, "the top 1% of NEW targets take {new:.3}");
+ }
+ 
++/// A class that defines a method of an ancestor again says OVERRIDE, and only
++/// then: the AVM rejects either mistake, and so every class below it.
++#[test]
++fn a_method_of_an_ancestor_is_defined_again_with_override() {
++    let workspace = erp();
++    // Each class: its parent, and its methods with whether each says OVERRIDE.
++    type Class = (Option<String>, Vec<(String, bool)>);
++    let mut classes: BTreeMap<String, Class> = BTreeMap::new();
++    for file in workspace.files.iter().filter(|f| f.path.ends_with(".cls")) {
++        let mut parent = None;
++        let mut methods = Vec::new();
++        for line in file.text.lines() {
++            let line = line.trim();
++            if let Some(rest) = line.strip_prefix("CLASS ") {
++                parent = rest
++                    .split_once(" INHERITS ")
++                    .map(|(_, p)| p.trim_end_matches(':').to_string());
++            } else if let Some(rest) = line.strip_prefix("METHOD PUBLIC ") {
++                let over = rest.starts_with("OVERRIDE ");
++                let rest = rest.trim_start_matches("OVERRIDE ");
++                let name = rest.split_whitespace().nth(1).unwrap_or("");
++                let name = name.split('(').next().unwrap_or("").to_string();
++                methods.push((name, over));
++            }
++        }
++        let name = file.path["src/".len()..file.path.len() - ".cls".len()].replace('/', ".");
++        classes.insert(name, (parent, methods));
++    }
++    let mut checked = 0;
++    for (name, (parent, methods)) in &classes {
++        let mut inherited = BTreeSet::new();
++        let mut up = parent.clone();
++        while let Some(p) = up {
++            let (grand, defined) = &classes[&p];
++            inherited.extend(defined.iter().map(|(m, _)| m.clone()));
++            up = grand.clone();
++        }
++        for (method, over) in methods {
++            assert_eq!(
++                *over,
++                inherited.contains(method),
++                "{name}.{method}: OVERRIDE is {over}, an ancestor defines it: {}",
++                inherited.contains(method)
++            );
++            checked += usize::from(*over);
++        }
++    }
++    assert!(checked > 1000, "{checked} overrides");
++}
++
+ #[test]
+ fn the_launchers_are_nothing_but_includes() {
+     let workspace = erp();

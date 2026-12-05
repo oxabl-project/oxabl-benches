@@ -1,0 +1,8 @@
+completion/request_stale/expression time:   [3.4018 ms 3.4794 ms 3.5662 ms]
+completion/fresh/run_large time:   [7.0722 ms 7.1723 ms 7.3293 ms]
+daemon_cycle/warm_single_edit_cycle time:   [1.4706 ms 1.5030 ms 1.5412 ms]
+daemon_cycle/features_on_one_revision time:   [5.8330 ms 5.9808 ms 6.1333 ms]
+references/search_every_lens_of_a_class time:   [7.9811 ms 8.1736 ms 8.3677 ms]
+check/file              time:   [2.8624 ms 2.9001 ms 2.9542 ms]
+format/file_end_to_end  time:   [1.6349 ms 1.6545 ms 1.6794 ms]
+navigation/definitions  time:   [2.3726 ms 2.4180 ms 2.4875 ms]

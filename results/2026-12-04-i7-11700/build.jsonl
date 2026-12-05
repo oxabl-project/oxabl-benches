@@ -1,0 +1,12 @@
+{"label": "oxabl cold 1", "exit": 0, "peak_rss_mb": 261, "tool_processes": 1, "tool_cpu_s": 107.01}
+{"label": "oxabl no-change 1", "exit": 0, "peak_rss_mb": 96, "tool_processes": 1, "tool_cpu_s": 5.21}
+{"label": "oxabl cold 2", "exit": 0, "peak_rss_mb": 267, "tool_processes": 1, "tool_cpu_s": 107.99}
+{"label": "oxabl no-change 2", "exit": 0, "peak_rss_mb": 97, "tool_processes": 1, "tool_cpu_s": 4.63}
+{"label": "oxabl cold 3", "exit": 0, "peak_rss_mb": 281, "tool_processes": 1, "tool_cpu_s": 108.78}
+{"label": "oxabl no-change 3", "exit": 0, "peak_rss_mb": 93, "tool_processes": 1, "tool_cpu_s": 6.26}
+{"label": "riverside cold 1", "rcode_files": 10386, "files_with_errors": 0, "error_samples": {}, "peak_rss_mb": 7541, "tool_processes": 1, "tool_cpu_s": 1357.03}
+{"label": "riverside no-change 1", "rcode_files": 10386, "files_with_errors": 0, "error_samples": {}, "peak_rss_mb": 1324, "tool_processes": 1, "tool_cpu_s": 50.25}
+{"label": "riverside cold 2", "rcode_files": 10386, "files_with_errors": 0, "error_samples": {}, "peak_rss_mb": 4223, "tool_processes": 1, "tool_cpu_s": 1200.81}
+{"label": "riverside no-change 2", "rcode_files": 10386, "files_with_errors": 0, "error_samples": {}, "peak_rss_mb": 1118, "tool_processes": 1, "tool_cpu_s": 60.44}
+{"label": "riverside cold 3", "rcode_files": 10386, "files_with_errors": 0, "error_samples": {}, "peak_rss_mb": 6905, "tool_processes": 1, "tool_cpu_s": 1420.26}
+{"label": "riverside no-change 3", "rcode_files": 10386, "files_with_errors": 0, "error_samples": {}, "peak_rss_mb": 1372, "tool_processes": 1, "tool_cpu_s": 43.35}

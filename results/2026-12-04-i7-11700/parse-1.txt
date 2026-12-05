@@ -1,0 +1,14 @@
+== oxabl 34f56853, 1 threads
+Found 10386 ABL files
+oxabl run 1: wall 13.62 s, peak RSS 33424 KB
+Found 10386 ABL files
+oxabl run 2: wall 13.26 s, peak RSS 38812 KB
+Found 10386 ABL files
+oxabl run 3: wall 13.35 s, peak RSS 38940 KB
+
+== Proparse (Riverside), 1 threads
+files=10386 setup_ms=729.5 jvm_start_to_main_ms=27
+{"pass":1,"ms":297154.7,"files":10386,"failures":0,"syntax_errors":0,"mode":"parse","threads":1}
+{"pass":2,"ms":282118.7,"files":10386,"failures":0,"syntax_errors":0,"mode":"parse","threads":1}
+{"pass":3,"ms":270790.2,"files":10386,"failures":0,"syntax_errors":0,"mode":"parse","threads":1}
+riverside: wall 850.96 s, peak RSS 1762872 KB

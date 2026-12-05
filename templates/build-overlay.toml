@@ -1,0 +1,15 @@
+# oxabl build settings for the generated workspace. The workspace's own oxabl.toml
+# sets the PROPATH (include_paths = ["src", "."]) and the schema.
+[workspace.preprocessor]
+proversion = "@OPENEDGE_VERSION@"
+
+[build]
+output = "build/r"
+
+[build.cache]
+local = "@WORK@/cache"
+
+[build.workers]
+command = ["@DLC@/bin/_progres", "-b", "-q", "-db", "@DB@", "-RO", "-p", "{program}"]
+count = @WORKERS@
+env = { DLC = "@DLC@", LD_LIBRARY_PATH = "@OE_LIB@", PROTERMCAP = "@DLC@/protermcap", TERM = "xterm" }

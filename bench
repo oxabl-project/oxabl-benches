@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# Usage: ./bench setup|machine|lsp|build|parse|site|all
+set -euo pipefail
+here=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
+case ${1:-} in
+    setup | machine | lsp | build | parse | site) exec "$here/scripts/$1.sh" ;;
+    all) for s in machine lsp build parse site; do "$here/scripts/$s.sh"; done ;;
+    *) sed -n '2p' "$0"; exit 2 ;;
+esac

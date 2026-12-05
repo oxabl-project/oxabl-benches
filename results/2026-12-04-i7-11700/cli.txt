@@ -1,0 +1,5 @@
+    Finished `release` profile [optimized] target(s) in 0.27s
+surface    wall s  peak RSS MB
+check-lsp  0.03    15.1
+check-ws   5.09    318.9
+format-ws  0.36    207.1

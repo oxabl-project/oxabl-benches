@@ -1,0 +1,11 @@
+date: 2026-12-04
+cpu: 11th Gen Intel(R) Core(TM) i7-11700 @ 2.50GHz
+cores: 8 per socket, threads: 16
+ram: 32 GiB
+kernel: Linux 7.2
+oxabl: oxabl 10.0.1 (extension 0.17.1, tag oxabl-v10.0.1, commit 34f5685)
+riverside: riversidesoftware.openedge-abl-lsp 1.38.1 (language server 1.28.1, Proparse 3.11.1)
+openedge: OpenEdge Release 12.8.9
+rust: rustc 1.100.0
+python: Python 3.14.8
+java (riverside): the JRE bundled with the extension, Eclipse Adoptium 21.0.13
