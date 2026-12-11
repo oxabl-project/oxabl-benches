@@ -1,0 +1,9 @@
+# SHA-256, file name and URL of each public input of ./bench throughput.
+# The files are downloaded, never committed: each keeps the licence of its project.
+804f9c1b6c64568c39dd48eee88b77ba92d0b5d0f44f425bc96bcfe052824644 typescript.js https://raw.githubusercontent.com/oxc-project/bench-javascript-parser-written-in-rust/cf6869f14ca7cbba3f2e6c73895c4c94f8b27ece/files/typescript.js
+9e5766aecbce9b71b6e0f1536386c40638e0c754c7e99ad157eb3f96a7e976b7 cal.com.tsx https://raw.githubusercontent.com/oxc-project/bench-javascript-parser-written-in-rust/cf6869f14ca7cbba3f2e6c73895c4c94f8b27ece/files/cal.com.tsx
+467bc651a58afd03a27210c14dea45cc41cbb67f886e8e59649bb3b242e6ca14 checker.ts https://raw.githubusercontent.com/microsoft/TypeScript/v5.6.3/src/compiler/checker.ts
+ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb three.module.js https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js
+2fe2cd37f3acd18f4fafd71864ad03691383bc3164706ead2e905171e6e6659d dataset.py https://raw.githubusercontent.com/astral-sh/ruff/0.17.7/crates/ruff_benchmark/resources/large/dataset.py
+87146b2d36ed7f8da098d188612037f27e9035a643b3ccc78d191601dc2eb495 pydantic_types.py https://raw.githubusercontent.com/astral-sh/ruff/0.17.7/crates/ruff_benchmark/resources/pydantic/types.py
+0fd9d5b03e0d69507088f4adde8b8b2b6ca057dfdfacd61da851d102fac3fa3a test_descr.py https://raw.githubusercontent.com/python/cpython/v3.13.0/Lib/test/test_descr.py

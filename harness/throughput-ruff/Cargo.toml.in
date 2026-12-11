@@ -1,0 +1,21 @@
+[package]
+name = "throughput-ruff"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+# Ruff's Python parser is not published as a stable crate, so it comes from
+# Ruff's repository at the tag below; Cargo.lock holds the commit.
+[dependencies]
+ruff_python_parser = { git = "https://github.com/astral-sh/ruff.git", tag = "@RUFF_VERSION@" }
+tikv-jemallocator = "=0.7.0"
+
+# Ruff's own release profile for the parser: its workspace sets these.
+[profile.release]
+lto = "fat"
+codegen-units = 16
+
+[profile.release.package.ruff_python_parser]
+codegen-units = 1
+[profile.release.package.ruff_python_ast]
+codegen-units = 1

@@ -1,0 +1,18 @@
+[package]
+name = "throughput-oxabl"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+# oxabl's crates, from the checkout that `scripts/base.sh` makes at
+# OXABL_THROUGHPUT_REV (versions.env). They build with Cargo's default release
+# profile, as oxabl's own binary does, and with the allocator of that binary.
+[dependencies]
+oxabl_bench = { path = "@OXABL@/crates/oxabl_bench" }
+oxabl_common = { path = "@OXABL@/crates/oxabl_common" }
+oxabl_lexer = { path = "@OXABL@/crates/oxabl_lexer" }
+oxabl_parser = { path = "@OXABL@/crates/oxabl_parser" }
+oxabl_pipeline = { path = "@OXABL@/crates/oxabl_pipeline" }
+oxabl_preprocessor = { path = "@OXABL@/crates/oxabl_preprocessor" }
+oxabl_workspace = { path = "@OXABL@/crates/oxabl_workspace" }
+tikv-jemallocator = "=0.7.0"

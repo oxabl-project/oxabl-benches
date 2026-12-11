@@ -1,0 +1,12 @@
+[package]
+name = "history"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+# Built inside a snapshot of oxabl's lexer and parser (`scripts/techniques.sh`
+# puts this package next to them): the same source runs against four revisions.
+[dependencies]
+oxabl_lexer = { path = "../crates/oxabl_lexer" }
+oxabl_parser = { path = "../crates/oxabl_parser" }
+tikv-jemallocator = "=0.7.0"

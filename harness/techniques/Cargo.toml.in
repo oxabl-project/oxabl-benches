@@ -1,0 +1,20 @@
+[package]
+name = "techniques"
+version = "0.1.0"
+edition = "2024"
+publish = false
+build = "build.rs"
+
+# oxabl's crates, from the checkout at OXABL_THROUGHPUT_REV (versions.env).
+[dependencies]
+memchr = "=2.7.6"
+oxabl_ast = { path = "@OXABL@/crates/oxabl_ast" }
+oxabl_common = { path = "@OXABL@/crates/oxabl_common" }
+oxabl_lexer = { path = "@OXABL@/crates/oxabl_lexer" }
+oxabl_parser = { path = "@OXABL@/crates/oxabl_parser" }
+oxabl_preprocessor = { path = "@OXABL@/crates/oxabl_preprocessor" }
+oxabl_schema = { path = "@OXABL@/crates/oxabl_schema" }
+oxabl_semantic = { path = "@OXABL@/crates/oxabl_semantic" }
+oxabl_workspace = { path = "@OXABL@/crates/oxabl_workspace" }
+rustc-hash = "=2.1.2"
+tikv-jemallocator = "=0.7.0"

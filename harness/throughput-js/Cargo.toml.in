@@ -1,0 +1,28 @@
+[package]
+name = "throughput-js"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+# The parsers of the JavaScript and TypeScript projects, each at its pinned
+# version (versions.env), built with oxc's release profile (below).
+[dependencies]
+oxc = "=@OXC_VERSION@"
+swc_ecma_parser = { version = "=@SWC_VERSION@", features = ["typescript"] }
+# The AST and common crates that swc_ecma_parser's version builds on.
+swc_ecma_ast = "=31.0.1"
+swc_common = "=28.0.0"
+swc_next_allocator = "=@SWC_NEXT_VERSION@"
+swc_next_ecma_parser = "=@SWC_NEXT_VERSION@"
+tree-sitter = "=@TREE_SITTER_VERSION@"
+tree-sitter-javascript = "=@TREE_SITTER_JS_VERSION@"
+mimalloc = { package = "mimalloc-safe", version = "=0.2.1" }
+
+# oxc's release profile.
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = "symbols"
+debug = false
+panic = "abort"
