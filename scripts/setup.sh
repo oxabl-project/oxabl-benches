@@ -1,7 +1,9 @@
 #!/usr/bin/env bash
-# Fetch oxabl at the pinned tag, generate the workspace, write both tools'
-# project files and make the `app` database from the workspace's schema.
-source "$(dirname "${BASH_SOURCE[0]}")/common.sh"
+# Fetch oxabl at the pinned tag and generate the workspace. With DLC set (an
+# OpenEdge installation), also write both tools' project files and make the
+# `app` database from the workspace's schema; ./bench lsp and ./bench build
+# need those, ./bench throughput and ./bench techniques do not.
+source "$(dirname "${BASH_SOURCE[0]}")/base.sh"
 
 if [[ ! -d $OXABL_SRC/.git ]]; then
     git clone --quiet --depth 1 --branch "$OXABL_TAG" https://github.com/oxabl-project/oxabl.git "$OXABL_SRC"
@@ -21,6 +23,13 @@ done
 # when this run measures the same input.
 (cd "$CORPUS" && find src inc schema oxabl.toml -type f -print0 | LC_ALL=C sort -z | xargs -0 sha256sum |
     sha256sum | sed 's/ .*//; s/^/sha256 /') | tee -a "$RESULTS/corpus.txt"
+
+if [[ -z ${DLC:-} ]]; then
+    echo "DLC is not set: the OpenEdge project files and the database are skipped."
+    echo "ready: $CORPUS"
+    exit 0
+fi
+source "$(dirname "${BASH_SOURCE[0]}")/common.sh"
 
 fill() {
     sed -e "s|@OPENEDGE_VERSION@|$OPENEDGE_VERSION|g" -e "s|@WORKERS@|$WORKERS|g" \

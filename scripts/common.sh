@@ -1,22 +1,7 @@
 # shellcheck shell=bash
-# Shared settings for every script. Source it; do not run it.
-set -euo pipefail
-
-REPO=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
-# shellcheck source=versions.env
-source "$REPO/versions.env"
-
-WORK=${WORK:-$REPO/work}
-WORK=$(mkdir -p "$WORK" && cd "$WORK" && pwd)
-CORPUS=$WORK/corpus
-OXABL_SRC=$WORK/oxabl
-DBDIR=$WORK/db
-DB=$DBDIR/app
-RESULTS=${RESULTS:-$WORK/results}
-export WORK CORPUS OXABL_SRC DBDIR DB RESULTS
-mkdir -p "$RESULTS"
-
-die() { echo "error: $*" >&2; exit 1; }
+# Settings of the scripts that need OpenEdge and the two VS Code extensions.
+# Source it; do not run it. `base.sh` holds what every script needs.
+source "$(dirname "${BASH_SOURCE[0]}")/base.sh"
 
 # OpenEdge: DLC is required; OE_LIB is an optional directory of shared libraries
 # that the OpenEdge binaries need and the system lacks (for example libcrypt.so.1).
@@ -48,5 +33,3 @@ clean_corpus() {
         rm -rf -- "${CORPUS:?}/$p"
     done
 }
-
-record_load() { echo "$(date -Is) $1 $(cut -d' ' -f1-3 /proc/loadavg)" >> "$RESULTS/load.txt"; }
