@@ -1,0 +1,10 @@
+=== START oxabl-1t-warm 2026-12-11T19:18:57Z ===
+ 19:18:57 up 14 days,  2:25,  9 users,  load average: 1.40, 2.32, 4.54
+Found 10386 ABL files
+oxabl-1t-warm run 1: wall 12.73 s, user 11.64 s, sys 1.04 s, peak RSS 38256 KB
+Found 10386 ABL files
+oxabl-1t-warm run 2: wall 17.54 s, user 15.89 s, sys 1.53 s, peak RSS 36824 KB
+Found 10386 ABL files
+oxabl-1t-warm run 3: wall 14.19 s, user 12.89 s, sys 1.22 s, peak RSS 38348 KB
+=== END oxabl-1t-warm 2026-12-11T19:19:42Z ===
+ 19:19:42 up 14 days,  2:25,  9 users,  load average: 1.23, 2.15, 4.38

@@ -1,0 +1,9 @@
+=== START esbuild 2026-12-11T19:10:24Z ===
+ 19:10:24 up 14 days,  2:16,  9 users,  load average: 1.32, 6.65, 6.91
+esbuild v0.28.2 typescript.js              bytes=  8207497 lines= 171676 | med= 0.41992s (min=0.35857s max=0.45937s, n=11) |   19.55 MB/s (  18.64 MiB/s) |    408833 lines/s (sink=0)
+esbuild v0.28.2 checker.ts                 bytes=  3057958 lines=  52760 | med= 0.11644s (min=0.07792s max=0.12649s, n=11) |   26.26 MB/s (  25.05 MiB/s) |    453123 lines/s (sink=0)
+# note: esbuild reported 1330 semantic/parser error(s) on cal.com.tsx (e.g. Multiple exports with the same name "default")
+esbuild v0.28.2 cal.com.tsx                bytes=  1056294 lines=  30591 | med= 2.09921s (min=1.69743s max=2.32139s, n=11) |    0.50 MB/s (   0.48 MiB/s) |     14573 lines/s (sink=0)
+esbuild v0.28.2 three.module.js            bytes=  1314681 lines=  54571 | med= 0.06254s (min=0.04748s max=0.07949s, n=11) |   21.02 MB/s (  20.05 MiB/s) |    872525 lines/s (sink=0)
+=== END esbuild 2026-12-11T19:18:57Z ===
+ 19:18:57 up 14 days,  2:25,  9 users,  load average: 1.40, 2.32, 4.54

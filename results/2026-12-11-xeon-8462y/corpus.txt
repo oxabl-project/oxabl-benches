@@ -1,0 +1,11 @@
+files                    14380
+roots                    10386
+lines                    5495462
+abl_files                14378
+abl_bytes                210637732
+abl_lines                5360149
+root_bytes               157768355
+root_lines               4073639
+expanded_bytes           1384769892
+expanded_lines           35668825
+expanded_tokens          239669189

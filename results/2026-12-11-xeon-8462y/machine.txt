@@ -1,0 +1,13 @@
+date: 2026-12-11
+cpu: Intel(R) Xeon(R) Platinum 8462Y+ (KVM guest; L2 96 MiB, L3 16 MiB)
+cores: 24 per socket, threads: 24
+ram: 62 GiB
+kernel: Linux 7.2.15
+oxabl (throughput, techniques): oxabl 10.1.0 and 42 later commits; its lexer, parser, AST and preprocessor are those of commit 40c7494f1e9c5b5cbe8070d343e96aac555ac2fd
+rust: rustc 1.100.0 (0ef1bc386 2026-11-09)
+go: go version go1.27.4 linux/amd64
+c compiler: gcc (GCC) 16.2.1 20260810
+java (proparse): openjdk version "21.0.13.1" 2026-11-17
+maven (proparse): Apache Maven 3.10.2
+proparse: Riverside 3.11.1 (eu.rssw.openedge.parsers:proparse)
+benchmark core: 2 (every single-core run); 0-15 for the 16-thread runs

@@ -1,0 +1,9 @@
+=== START Proparse Riverside 3.11.1 (1 thread, taskset -c 2) 2026-12-11T19:19:42Z ===
+ 19:19:42 up 14 days,  2:25,  9 users,  load average: 1.23, 2.15, 4.38
+files=10386 setup_ms=2096.7 jvm_start_to_main_ms=83
+{"pass":1,"ms":669304.2,"files":10386,"failures":0,"syntax_errors":0,"mode":"parse","threads":1}
+{"pass":2,"ms":707066.0,"files":10386,"failures":0,"syntax_errors":0,"mode":"parse","threads":1}
+{"pass":3,"ms":688841.0,"files":10386,"failures":0,"syntax_errors":0,"mode":"parse","threads":1}
+riverside-1t: wall 2067.68 s, user 2022.24 s, sys 31.52 s, peak RSS 636584 KB
+=== END Proparse Riverside 3.11.1 (1 thread) 2026-12-11T19:54:10Z ===
+ 19:54:10 up 14 days,  3:00, 11 users,  load average: 5.95, 3.28, 2.40

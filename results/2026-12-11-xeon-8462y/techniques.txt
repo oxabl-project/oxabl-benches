@@ -1,0 +1,28 @@
+=== START techniques 2026-12-11T18:59:57Z ===
+ 18:59:57 up 14 days,  2:06,  9 users,  load average: 2.22, 4.39, 5.82
+=== BASELINES (large_mixed = 1048400 bytes, lsp_bench_expanded = 130855 bytes) ===
+large_mixed lex       : 4.1568 ms (min 4.1300, max 4.2884)
+large_mixed lex+parse : 10.9699 ms (min 10.6578, max 11.9317)
+large_mixed preprocess: 0.3015 ms (min 0.2963, max 0.3150)
+
+=== TECHNIQUE 1: Generated match_keyword vs HashMap ===
+Keyword table entries: 1001, word tokens in large_mixed: 111200
+Matched keywords: 75320 / 111200 (67.7%)
+codegen match_keyword     : 1.3994 ms (min 1.3626, max 1.5393)
+HashMap<String> (alloc)   : 4.5225 ms (min 4.0614, max 5.0310) | speedup 3.23x | delta 3.1231 ms (42.9% of lex, 22.2% of lex+parse)
+HashMap<&str> (stack buf) : 3.9923 ms (min 3.8482, max 5.1362) | speedup 2.85x | delta 2.5929 ms (38.4% of lex, 19.1% of lex+parse)
+FxHashMap<&str> (stack)   : 2.8988 ms (min 2.3574, max 3.4266) | speedup 2.07x | delta 1.4994 ms (26.5% of lex, 12.0% of lex+parse)
+
+=== TECHNIQUE 2: memchr SIMD trigger scan vs byte-by-byte loop ===
+large_mixed scan hits     : 6160
+memchr SIMD scan          : 0.1315 ms (min 0.1291, max 0.1334) (7971.7 MB/s)
+byte-by-byte loop         : 1.4268 ms (min 1.4207, max 1.4502) (734.8 MB/s) | speedup 10.85x | delta 1.2953 ms (81.1% of preprocess, 10.3% of pp+lex+parse)
+
+=== TECHNIQUE 3: Interned FoldedNameId vs HashMap<String> symbol table ===
+lsp_bench lex+parse       : 0.7472 ms
+lsp_bench declare+resolve : 0.2099 ms (min 0.2084, max 0.2132)
+lsp_bench identifier occurrences: 6620, distinct spellings: 121
+FoldedNameId + FxHashMap  : 0.0606 ms (min 0.0605, max 0.0608)
+HashMap<String> lowercase : 0.7204 ms (min 0.7189, max 0.7233) | speedup 11.88x | delta 0.6598 ms (75.9% of declare+resolve)
+=== END techniques 2026-12-11T19:00:06Z ===
+ 19:00:06 up 14 days,  2:06,  9 users,  load average: 2.18, 4.32, 5.78

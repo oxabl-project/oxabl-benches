@@ -1,0 +1,15 @@
+2026-12-11T18:23:40Z oxabl-throughput-start 3.44 5.75 8.20
+2026-12-11T18:27:06Z oxabl-throughput-end 4.89 5.28 7.49
+2026-12-11T18:55:35Z industry-parsers-start 2.46 6.07 6.66
+2026-12-11T18:59:57Z techniques-start 2.22 4.39 5.82
+2026-12-11T19:00:06Z techniques-end 2.18 4.32 5.78
+2026-12-11T19:00:07Z hist-snapshots-start 2.18 4.32 5.78
+2026-12-11T19:00:44Z hist-snapshots-end 2.13 4.08 5.65
+2026-12-11T19:00:44Z oxabl-conformance-start 2.13 4.08 5.65
+2026-12-11T19:01:47Z oxabl-conformance-end 2.87 3.82 5.44
+2026-12-11T19:02:20Z proparse-16t-start 2.22 3.58 5.31
+2026-12-11T19:07:43Z proparse-16t-end 15.45 11.18 8.16
+2026-12-11T19:10:24Z esbuild-start 1.32 6.65 6.91
+2026-12-11T19:18:57Z esbuild-end 1.40 2.32 4.54
+2026-12-11T19:19:42Z proparse-1t-start 1.23 2.15 4.38
+2026-12-11T19:54:10Z proparse-1t-end 5.95 3.28 2.40

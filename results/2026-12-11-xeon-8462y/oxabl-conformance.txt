@@ -1,0 +1,19 @@
+=== START oxabl conformance 2026-12-11T19:00:44Z ===
+ 19:00:44 up 14 days,  2:06,  9 users,  load average: 2.13, 4.08, 5.65
+--- 1 thread (taskset -c 2) ---
+Found 10386 ABL files
+oxabl-1t run 1: wall 27.87 s, user 18.21 s, sys 3.30 s, peak RSS 40100 KB
+Found 10386 ABL files
+oxabl-1t run 2: wall 14.63 s, user 13.25 s, sys 1.29 s, peak RSS 37820 KB
+Found 10386 ABL files
+oxabl-1t run 3: wall 16.59 s, user 15.02 s, sys 1.47 s, peak RSS 36432 KB
+ 19:01:43 up 14 days,  2:07,  9 users,  load average: 1.56, 3.58, 5.37
+--- 16 threads (taskset -c 0-15) ---
+Found 10386 ABL files
+oxabl-16t run 1: wall 1.35 s, user 18.56 s, sys 2.33 s, peak RSS 335692 KB
+Found 10386 ABL files
+oxabl-16t run 2: wall 1.28 s, user 17.67 s, sys 2.23 s, peak RSS 319512 KB
+Found 10386 ABL files
+oxabl-16t run 3: wall 1.31 s, user 18.06 s, sys 2.35 s, peak RSS 330340 KB
+=== END oxabl conformance 2026-12-11T19:01:47Z ===
+ 19:01:47 up 14 days,  2:07,  9 users,  load average: 2.87, 3.82, 5.44

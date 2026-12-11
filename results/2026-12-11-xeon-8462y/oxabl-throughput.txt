@@ -1,0 +1,25 @@
+=== START 2026-12-11T18:23:40Z ===
+ 18:23:40 up 14 days,  1:29,  9 users,  load average: 3.44, 5.75, 8.20
+large_mixed_1mb [lex]                      bytes=    1048400 lines=    34080 tokens=    175681 | med=  0.0043s (min=0.0042s max=0.0051s, n=11) |  245.11 MB/s ( 233.75 MiB/s) |   7967593 lines/s |   41072613 tok/s
+large_mixed_1mb [parse_only]               bytes=    1048400 lines=    34080 tokens=    175681 | med=  0.0068s (min=0.0065s max=0.0072s, n=11) |  154.54 MB/s ( 147.38 MiB/s) |   5023503 lines/s |   25895954 tok/s
+large_mixed_1mb [lex+parse]                bytes=    1048400 lines=    34080 tokens=    175681 | med=  0.0113s (min=0.0110s max=0.0120s, n=11) |   92.69 MB/s (  88.40 MiB/s) |   3013151 lines/s |   15532668 tok/s
+large_mixed_1mb [lex+parse no-drop]        bytes=    1048400 lines=    34080 tokens=    175681 | med=  0.0109s (min=0.0106s max=0.0117s, n=11) |   96.50 MB/s (  92.03 MiB/s) |   3136920 lines/s |   16170692 tok/s
+lsp_bench.p: raw_bytes=129286 raw_lines=3385 expanded_bytes=130855 expanded_lines=3432
+lsp_bench_expanded [lex]                   bytes=     130855 lines=     3432 tokens=     20520 | med=  0.0004s (min=0.0004s max=0.0004s, n=11) |  359.60 MB/s ( 342.94 MiB/s) |   9431493 lines/s |   56391095 tok/s
+lsp_bench_expanded [parse_only]            bytes=     130855 lines=     3432 tokens=     20520 | med=  0.0006s (min=0.0006s max=0.0006s, n=11) |  207.69 MB/s ( 198.06 MiB/s) |   5447070 lines/s |   32568145 tok/s
+lsp_bench_expanded [lex+parse]             bytes=     130855 lines=     3432 tokens=     20520 | med=  0.0011s (min=0.0010s max=0.0016s, n=11) |  123.51 MB/s ( 117.79 MiB/s) |   3239481 lines/s |   19368922 tok/s
+lsp_bench_expanded [lex+parse no-drop]     bytes=     130855 lines=     3432 tokens=     20520 | med=  0.0010s (min=0.0010s max=0.0012s, n=11) |  132.02 MB/s ( 125.91 MiB/s) |   3462623 lines/s |   20703095 tok/s
+ERP raw inventory: abl_files=14378 roots=10386 raw_bytes=210637732 raw_lines=5360149
+ERP roots-only raw: root_bytes=157768355 root_lines=4073639
+ERP expanded inventory: units=10386 exp_bytes=1384769892 (1384.77 MB) exp_lines=35668825 tokens=239669189 parse_errors=0
+ERP largest expanded root: src/app/m41/p4167.p bytes=1224123 lines=29544
+erp_largest_root_expanded [lex]            bytes=    1224123 lines=    29544 tokens=    202781 | med=  0.0033s (min=0.0032s max=0.0035s, n=11) |  369.64 MB/s ( 352.52 MiB/s) |   8921192 lines/s |   61232339 tok/s
+erp_largest_root_expanded [parse_only]     bytes=    1224123 lines=    29544 tokens=    202781 | med=  0.0105s (min=0.0098s max=0.0107s, n=11) |  116.52 MB/s ( 111.12 MiB/s) |   2812126 lines/s |   19301573 tok/s
+erp_largest_root_expanded [lex+parse]      bytes=    1224123 lines=    29544 tokens=    202781 | med=  0.0124s (min=0.0119s max=0.0136s, n=11) |   99.12 MB/s (  94.52 MiB/s) |   2392124 lines/s |   16418808 tok/s
+erp_largest_root_expanded [lex+parse no-drop] bytes=    1224123 lines=    29544 tokens=    202781 | med=  0.0113s (min=0.0112s max=0.0130s, n=11) |  108.47 MB/s ( 103.45 MiB/s) |   2617990 lines/s |   17969085 tok/s
+erp_10386_expanded [lex]                   bytes= 1384769892 lines= 35668825 tokens= 239669189 | med=  4.0348s (min=2.9877s max=4.1459s, n=5) |  343.20 MB/s ( 327.30 MiB/s) |   8840211 lines/s |   59399941 tok/s
+erp_10386_expanded [lex+parse]             bytes= 1384769892 lines= 35668825 tokens= 239669189 | med= 13.3652s (min=12.2745s max=13.9918s, n=5) |  103.61 MB/s (  98.81 MiB/s) |   2668780 lines/s |   17932307 tok/s
+erp_10386_inmem [preprocess_only]          bytes= 1384769892 lines= 35668825 tokens= 239669189 | med=  1.0347s (min=1.0185s max=1.0573s, n=3) | 1338.36 MB/s (1276.36 MiB/s) |  34473328 lines/s |  231636297 tok/s
+erp_10386_inmem [pp+lex+parse]             bytes= 1384769892 lines= 35668825 tokens= 239669189 | med= 15.6855s (min=15.2277s max=16.7028s, n=3) |   88.28 MB/s (  84.19 MiB/s) |   2274001 lines/s |   15279671 tok/s
+=== END 2026-12-11T18:27:06Z ===
+ 18:27:06 up 14 days,  1:33, 10 users,  load average: 4.89, 5.28, 7.49

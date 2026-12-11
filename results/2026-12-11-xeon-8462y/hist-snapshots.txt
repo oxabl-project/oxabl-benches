@@ -1,0 +1,12 @@
+=== START hist-snapshots 2026-12-11T19:00:07Z ===
+ 19:00:07 up 14 days,  2:06,  9 users,  load average: 2.18, 4.32, 5.78
+pre-pools:1mb          tok_sz=48B | lex=  7.778ms ( 134.8 MB/s, 7.563..8.061) | parse= 16.068ms (  65.2 MB/s, 13.538..16.568) | lex+parse= 25.661ms (  40.9 MB/s, 20.679..29.284)
+pre-pools:lsp          tok_sz=48B | lex=  0.577ms ( 227.0 MB/s, 0.566..0.590) | parse=  1.515ms (  86.4 MB/s, 1.501..1.571) | lex+parse=  2.186ms (  59.9 MB/s, 2.159..2.209)
+pre-token12:1mb        tok_sz=48B | lex=  7.648ms ( 137.1 MB/s, 7.432..7.950) | parse=  8.843ms ( 118.6 MB/s, 8.647..10.224) | lex+parse= 18.744ms (  55.9 MB/s, 18.044..20.917)
+pre-token12:lsp        tok_sz=48B | lex=  0.545ms ( 240.2 MB/s, 0.528..0.609) | parse=  0.861ms ( 151.9 MB/s, 0.807..0.939) | lex+parse=  1.461ms (  89.6 MB/s, 1.427..1.593)
+post-token12:1mb       tok_sz=12B | lex=  4.863ms ( 215.6 MB/s, 4.727..5.748) | parse=  9.213ms ( 113.8 MB/s, 8.682..9.907) | lex+parse= 14.138ms (  74.2 MB/s, 13.761..15.800)
+post-token12:lsp       tok_sz=12B | lex=  0.355ms ( 368.4 MB/s, 0.345..0.477) | parse=  0.740ms ( 176.8 MB/s, 0.692..0.927) | lex+parse=  1.044ms ( 125.3 MB/s, 1.040..1.084)
+head:1mb               tok_sz=12B | lex=  4.122ms ( 254.3 MB/s, 4.010..4.696) | parse=  6.522ms ( 160.7 MB/s, 6.395..6.802) | lex+parse= 10.998ms (  95.3 MB/s, 10.793..12.799)
+head:lsp               tok_sz=12B | lex=  0.336ms ( 389.7 MB/s, 0.335..0.347) | parse=  0.607ms ( 215.5 MB/s, 0.602..0.633) | lex+parse=  0.953ms ( 137.3 MB/s, 0.950..0.961)
+=== END hist-snapshots 2026-12-11T19:00:44Z ===
+ 19:00:44 up 14 days,  2:06,  9 users,  load average: 2.13, 4.08, 5.65

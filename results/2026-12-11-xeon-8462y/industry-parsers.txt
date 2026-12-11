@@ -1,0 +1,37 @@
+=== START industry parsers 2026-12-11T18:55:35Z ===
+ 18:55:35 up 14 days,  2:01,  9 users,  load average: 2.46, 6.07, 6.66
+--- industry-js (oxc, swc, swc-next, tree-sitter-js) ---
+oxc 0.162.0 typescript.js                  bytes=  8207497 lines= 171676 | med= 0.04220s (min=0.04119s max=0.04596s, n=11) |  194.51 MB/s ( 185.50 MiB/s) |   4068547 lines/s
+oxc 0.162.0 typescript.js (no-drop)        bytes=  8207497 lines= 171676 | med= 0.04193s (min=0.04111s max=0.04353s, n=11) |  195.72 MB/s ( 186.66 MiB/s) |   4093947 lines/s
+swc 48.1.1 typescript.js                   bytes=  8207497 lines= 171676 | med= 0.12764s (min=0.12378s max=0.15283s, n=11) |   64.30 MB/s (  61.32 MiB/s) |   1344974 lines/s
+swc 48.1.1 typescript.js (no-drop)         bytes=  8207497 lines= 171676 | med= 0.12773s (min=0.10460s max=0.13794s, n=11) |   64.26 MB/s (  61.28 MiB/s) |   1344088 lines/s
+swc-next 0.10.1 typescript.js              bytes=  8207497 lines= 171676 | med= 0.02607s (min=0.02541s max=0.02706s, n=11) |  314.81 MB/s ( 300.23 MiB/s) |   6584884 lines/s
+tree-sitter-js 0.25 typescript.js          bytes=  8207497 lines= 171676 | med= 1.01738s (min=0.84930s max=1.04471s, n=7) |    8.07 MB/s (   7.69 MiB/s) |    168744 lines/s
+oxc 0.162.0 checker.ts                     bytes=  3057958 lines=  52760 | med= 0.01528s (min=0.01511s max=0.01787s, n=11) |  200.11 MB/s ( 190.84 MiB/s) |   3452542 lines/s
+oxc 0.162.0 checker.ts (no-drop)           bytes=  3057958 lines=  52760 | med= 0.01540s (min=0.01476s max=0.01658s, n=11) |  198.62 MB/s ( 189.41 MiB/s) |   3426786 lines/s
+swc 48.1.1 checker.ts                      bytes=  3057958 lines=  52760 | med= 0.03091s (min=0.02955s max=0.05380s, n=11) |   98.92 MB/s (  94.34 MiB/s) |   1706729 lines/s
+swc 48.1.1 checker.ts (no-drop)            bytes=  3057958 lines=  52760 | med= 0.02556s (min=0.02387s max=0.02724s, n=11) |  119.65 MB/s ( 114.11 MiB/s) |   2064361 lines/s
+swc-next 0.10.1 checker.ts                 bytes=  3057958 lines=  52760 | med= 0.00742s (min=0.00732s max=0.00767s, n=11) |  412.09 MB/s ( 393.00 MiB/s) |   7109847 lines/s
+oxc 0.162.0 cal.com.tsx                    bytes=  1056294 lines=  30591 | med= 0.00696s (min=0.00677s max=0.00743s, n=11) |  151.78 MB/s ( 144.75 MiB/s) |   4395565 lines/s
+oxc 0.162.0 cal.com.tsx (no-drop)          bytes=  1056294 lines=  30591 | med= 0.00684s (min=0.00673s max=0.00691s, n=11) |  154.42 MB/s ( 147.27 MiB/s) |   4472166 lines/s
+swc 48.1.1 cal.com.tsx                     bytes=  1056294 lines=  30591 | med= 0.01563s (min=0.01430s max=0.02608s, n=11) |   67.57 MB/s (  64.44 MiB/s) |   1956755 lines/s
+swc 48.1.1 cal.com.tsx (no-drop)           bytes=  1056294 lines=  30591 | med= 0.01210s (min=0.01154s max=0.01270s, n=11) |   87.28 MB/s (  83.23 MiB/s) |   2527549 lines/s
+swc-next 0.10.1 cal.com.tsx                bytes=  1056294 lines=  30591 | med= 0.00305s (min=0.00301s max=0.00312s, n=11) |  345.83 MB/s ( 329.81 MiB/s) |  10015599 lines/s
+oxc 0.162.0 three.module.js                bytes=  1314681 lines=  54571 | med= 0.00586s (min=0.00581s max=0.00652s, n=11) |  224.54 MB/s ( 214.14 MiB/s) |   9320403 lines/s
+oxc 0.162.0 three.module.js (no-drop)      bytes=  1314681 lines=  54571 | med= 0.00586s (min=0.00582s max=0.00607s, n=11) |  224.30 MB/s ( 213.91 MiB/s) |   9310465 lines/s
+swc 48.1.1 three.module.js                 bytes=  1314681 lines=  54571 | med= 0.01865s (min=0.01751s max=0.01930s, n=11) |   70.48 MB/s (  67.22 MiB/s) |   2925563 lines/s
+swc 48.1.1 three.module.js (no-drop)       bytes=  1314681 lines=  54571 | med= 0.01393s (min=0.01376s max=0.01552s, n=11) |   94.39 MB/s (  90.02 MiB/s) |   3917981 lines/s
+swc-next 0.10.1 three.module.js            bytes=  1314681 lines=  54571 | med= 0.00401s (min=0.00397s max=0.00411s, n=11) |  327.63 MB/s ( 312.45 MiB/s) |  13599401 lines/s
+tree-sitter-js 0.25 three.module.js        bytes=  1314681 lines=  54571 | med= 0.13731s (min=0.13686s max=0.14009s, n=7) |    9.57 MB/s (   9.13 MiB/s) |    397430 lines/s
+ 18:56:54 up 14 days,  2:03,  9 users,  load average: 2.08, 5.07, 6.25
+--- industry-ruff (ruff_python_parser) ---
+ruff 0.17.7 dataset.py                     bytes=    42660 lines=   1617 | med= 0.00069s (min=0.00067s max=0.00078s, n=11) |   61.74 MB/s (  58.88 MiB/s) |   2340305 lines/s
+ruff 0.17.7 dataset.py (no-drop)           bytes=    42660 lines=   1617 | med= 0.00056s (min=0.00055s max=0.00056s, n=11) |   76.84 MB/s (  73.28 MiB/s) |   2912383 lines/s
+ruff 0.17.7 pydantic_types.py              bytes=    26742 lines=    834 | med= 0.00026s (min=0.00026s max=0.00027s, n=11) |  103.05 MB/s (  98.27 MiB/s) |   3213659 lines/s
+ruff 0.17.7 pydantic_types.py (no-drop)    bytes=    26742 lines=    834 | med= 0.00022s (min=0.00022s max=0.00022s, n=11) |  121.71 MB/s ( 116.07 MiB/s) |   3795857 lines/s
+ruff 0.17.7 test_descr.py                  bytes=   202358 lines=   5904 | med= 0.00274s (min=0.00268s max=0.00326s, n=11) |   73.80 MB/s (  70.38 MiB/s) |   2153050 lines/s
+ruff 0.17.7 test_descr.py (no-drop)        bytes=   202358 lines=   5904 | med= 0.00229s (min=0.00219s max=0.00253s, n=11) |   88.25 MB/s (  84.17 MiB/s) |   2574906 lines/s
+ 18:56:59 up 14 days,  2:03,  9 users,  load average: 2.07, 5.02, 6.23
+--- esbuild (Go, GOMAXPROCS=1) ---
+esbuild v0.28.2 typescript.js              bytes=  8207497 lines= 171676 | med= 0.41425s (min=0.27291s max=0.51070s, n=11) |   19.81 MB/s (  18.90 MiB/s) |    414429 lines/s (sink=0)
+esbuild v0.28.2 checker.ts                 bytes=  3057958 lines=  52760 | med= 0.13323s (min=0.12487s max=0.15206s, n=11) |   22.95 MB/s (  21.89 MiB/s) |    396019 lines/s (sink=0)
